@@ -1,6 +1,6 @@
 {
   "name": "morphdots",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Animated dot-grid loaders that morph from one kind of work into the next",
   "license": "MIT",
   "author": "pxldi",
