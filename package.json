@@ -1,0 +1,55 @@
+{
+  "name": "morphdots",
+  "version": "0.1.0",
+  "description": "Animated dot-grid loaders that morph from one kind of work into the next",
+  "license": "MIT",
+  "author": "pxldi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pxldi/morphdots.git"
+  },
+  "homepage": "https://github.com/pxldi/morphdots#readme",
+  "keywords": [
+    "loader",
+    "spinner",
+    "dots",
+    "animation",
+    "react"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    }
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test 'test/**/*.test.ts'",
+    "demo": "vite demo",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "react": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

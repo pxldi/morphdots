@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>morphdots</title>
+    <style>
+      :root { color-scheme: dark; }
+      body { margin: 0; padding: 48px; background: #161719; color: #e6e6e9; font: 14px/1.5 system-ui, sans-serif; }
+      h1 { font-size: 20px; margin: 0 0 4px; }
+      p { color: #9a9ca3; margin: 0 0 32px; }
+      h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: #9a9ca3; margin: 40px 0 16px; }
+      .row { display: flex; flex-wrap: wrap; gap: 28px; }
+      figure { margin: 0; display: grid; justify-items: center; gap: 10px; }
+      figcaption { font-size: 12px; color: #9a9ca3; }
+      .stage { display: flex; align-items: center; gap: 24px; }
+      button { background: #222328; color: inherit; border: 1px solid #33353b; border-radius: 6px; padding: 6px 12px; font: inherit; cursor: pointer; }
+      button[aria-pressed='true'] { border-color: #e08a65; color: #e08a65; }
+      .buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+    </style>
+  </head>
+  <body>
+    <h1>morphdots</h1>
+    <p>Each kind of work has its own pattern. Click a kind to morph the big loader into it.</p>
+
+    <div class="stage">
+      <span id="big"></span>
+      <div class="buttons" id="buttons"></div>
+    </div>
+
+    <h2>Every kind, 5×5</h2>
+    <div class="row" id="five"></div>
+
+    <h2>3×3</h2>
+    <div class="row" id="three"></div>
+
+    <h2>Quiet (background work)</h2>
+    <div class="row" id="quiet"></div>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
